@@ -1,0 +1,52 @@
+# Certificates (generated)
+*.crt
+*-key.pem
+*.pem
+**/certs/
+
+# Logs
+*.log
+error.log
+access.log
+
+# OS files
+.DS_Store
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+
+# Backup files
+*.bak
+*.backup
+*.old
+*.tmp
+*~
+
+# Temporary files
+/tmp/
+**/tmp/
+
+# Shell script artifacts
+*.sh~
+#*#
+
+# Python artifacts
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node artifacts (if any)
+node_modules/
+package-lock.json
+npm-debug.log
